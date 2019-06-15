@@ -1,3 +1,1 @@
-Welcome to the OSS-Lab wiki!
-
-PROJECT IDEA!!!!!
+I am not entirely sure about what I want to work on, but I am interested in learning how to program a web application. I have very little experience with front end and back end programming. I would also like to work on an existing project to practice learning how to read and add onto code. The project will preferably be utility or game based; something I can use on a regular basis or a game that I can play. 
